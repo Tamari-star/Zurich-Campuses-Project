@@ -1,0 +1,10 @@
+"section","minutes","percent"
+"Step 9: Walking isochrones",0.88,92.4
+"Step 8: Maps (overview + per-campus)",0.06,6.3
+"Step 6: Baseline + baseline green + composite + availability",0.01,1
+"Step 1: OSM amenities",0,0
+"Step 2: University facilities (scrape+geocode)",0,0
+"Step 3: Combine & dedupe",0,0
+"Step 3b: Campus green space (area and polygons)",0,0
+"Step 4: Weighted + raw counts",0,0
+"Step 5: Metrics & overlap",0,0

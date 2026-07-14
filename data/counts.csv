@@ -1,0 +1,56 @@
+"campus","category","n","threshold"
+"ETH Hoenggerberg","Library",4,300
+"ETH Hoenggerberg","Park",61,300
+"ETH Hoenggerberg","Restaurant",2,300
+"ETH Hoenggerberg","Sports",1,300
+"ETH Hoenggerberg","Transport",5,300
+"UZH Irchel","Library",2,300
+"UZH Irchel","Park",1,300
+"UZH Irchel","Sports",1,300
+"UZH Oerlikon","Cafe",4,300
+"UZH Oerlikon","Culture",1,300
+"UZH Oerlikon","Restaurant",4,300
+"UZH Oerlikon","Transport",16,300
+"UZH Schlieren","Culture",1,300
+"UZH Schlieren","Restaurant",3,300
+"UZH Schlieren","Sports",4,300
+"UZH Schlieren","Transport",7,300
+"ZHdK Toni-Areal","Culture",1,300
+"ZHdK Toni-Areal","Restaurant",1,300
+"ZHdK Toni-Areal","Sports",2,300
+"ZHdK Toni-Areal","Transport",2,300
+"Zentrum","Bookshop",3,300
+"Zentrum","Cafe",7,300
+"Zentrum","Culture",1,300
+"Zentrum","Library",2,300
+"Zentrum","Restaurant",26,300
+"Zentrum","Sports",2,300
+"Zentrum","Transport",7,300
+"ETH Hoenggerberg","Library",4,600
+"ETH Hoenggerberg","Park",66,600
+"ETH Hoenggerberg","Restaurant",2,600
+"ETH Hoenggerberg","Sports",1,600
+"ETH Hoenggerberg","Transport",10,600
+"UZH Irchel","Library",3,600
+"UZH Irchel","Park",4,600
+"UZH Irchel","Sports",2,600
+"UZH Oerlikon","Bookshop",3,600
+"UZH Oerlikon","Cafe",18,600
+"UZH Oerlikon","Culture",1,600
+"UZH Oerlikon","Restaurant",27,600
+"UZH Oerlikon","Transport",45,600
+"UZH Schlieren","Culture",2,600
+"UZH Schlieren","Restaurant",10,600
+"UZH Schlieren","Sports",8,600
+"UZH Schlieren","Transport",13,600
+"ZHdK Toni-Areal","Culture",4,600
+"ZHdK Toni-Areal","Restaurant",7,600
+"ZHdK Toni-Areal","Sports",6,600
+"ZHdK Toni-Areal","Transport",12,600
+"Zentrum","Bookshop",5,600
+"Zentrum","Cafe",43,600
+"Zentrum","Culture",5,600
+"Zentrum","Library",2,600
+"Zentrum","Restaurant",119,600
+"Zentrum","Sports",8,600
+"Zentrum","Transport",44,600

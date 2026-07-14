@@ -1,0 +1,16 @@
+"a","b","dist_m","buffers_1km_overlap"
+"UZH Irchel","UZH Oerlikon",1808.57748364988,TRUE
+"ETH Hoenggerberg","ZHdK Toni-Areal",2001.32641189341,FALSE
+"UZH Irchel","Zentrum",2383.7517767447,FALSE
+"UZH Irchel","ZHdK Toni-Areal",2975.71890185034,FALSE
+"ETH Hoenggerberg","UZH Oerlikon",3073.55758647298,FALSE
+"Zentrum","ZHdK Toni-Areal",3212.91727553658,FALSE
+"ETH Hoenggerberg","UZH Irchel",3382.23240869695,FALSE
+"UZH Oerlikon","ZHdK Toni-Areal",3753.21515142271,FALSE
+"ETH Hoenggerberg","UZH Schlieren",3952.33698819895,FALSE
+"UZH Schlieren","ZHdK Toni-Areal",4147.38036556122,FALSE
+"UZH Oerlikon","Zentrum",4185.12042973434,FALSE
+"ETH Hoenggerberg","Zentrum",4721.34393970985,FALSE
+"UZH Irchel","UZH Schlieren",6938.52678695998,FALSE
+"UZH Oerlikon","UZH Schlieren",7016.84503422604,FALSE
+"UZH Schlieren","Zentrum",7265.15174129705,FALSE
